@@ -1,7 +1,9 @@
 #HMFT
 CODE for HMFT: Robust Visual Tracking through Hedging Multiple Features
+
 #Description
 This repository offers an implementation of an object-tracking algorithm that utilizes the hedging strategy to integrate multiple visual features. Correlation filters are trained for each feature, and their contributions are adaptively weighted to enhance both accuracy and robustness. In addition, an adaptive window is applied to emphasize the target region and minimize boundary effects. 
+
 #Dataset Information
 OTB-2015 https://pan.baidu.com/s/1TC6BF9erhDCENGYElfS3sw password: 9x8q
 GOT-10k http://got-10k.aitestunion.com/downloads
@@ -9,14 +11,17 @@ LaSOT http://vision.cs.stonybrook.edu/~lasot/download.html
 UAV123 https://ivul.kaust.edu.sa/benchmark-and-simulator-uav-tracking-dataset
 Temple color 128 https://pan.baidu.com/s/1vMBNieEzkEWxNJBLC8-wfg password: bn84
 Place downloaded datasets under the "data/" directory.
+
 #Code Information
 run_tracker.m--Entry point for running experiments
 trackerMain.m--core tracker implementation
 run_HMFT.m--the interfance for benchmark testing
+
 #Requirements
 Matlab2018
 VS2015
 Cuda11.1
+
 #Usage
 1.Install the vl_feat toolbox in your current path
    http://www.vlfeat.org/
